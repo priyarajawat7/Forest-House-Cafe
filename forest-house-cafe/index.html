@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forest House Cafe — Dwarka, New Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── Top contact bar ─────────────────────────────────── -->
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="topbar__item" href="https://maps.google.com/?q=Plot+No+32+Pocket+C-18+Sector+17+Dwarka+New+Delhi" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" class="ico"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      Plot No. 32, Pocket C-18, Sector 17, Dwarka, New Delhi - 110078
+    </a>
+    <div class="topbar__right">
+      <a class="topbar__item" href="tel:+919999051009">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+        +91 99990 51009
+      </a>
+      <span class="topbar__sep"></span>
+      <a class="topbar__item" href="mailto:info@foresthousecafe.com">
+        <svg viewBox="0 0 24 24" class="ico"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        info@foresthousecafe.com
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ── Header / nav ────────────────────────────────────── -->
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <path d="M24 6 8 20v20h32V20L24 6Z" class="house"/>
+          <path d="M24 6 8 20h32L24 6Z" class="roof"/>
+          <circle cx="13" cy="14" r="7" class="leaf"/><circle cx="35" cy="14" r="7" class="leaf"/>
+          <circle cx="24" cy="8"  r="7" class="leaf"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <strong>FOREST HOUSE</strong>
+        <em>CAFE</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a class="nav__link is-active" href="#">Home</a>
+      <a class="nav__link" href="#about">About Us</a>
+      <a class="nav__link" href="#menu">Menu</a>
+      <a class="nav__link" href="#gallery">Gallery</a>
+      <a class="nav__link" href="#events">Events</a>
+      <a class="nav__link" href="#contact">Contact Us</a>
+    </nav>
+
+    <a class="btn btn--ghost header__cta" href="#book">Book a Table</a>
+
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ── Hero ────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero__slides" id="slides">
+    <div class="hero__slide is-active" style="--img:url('images/hero-2.jpg')"></div>
+  </div>
+
+  <!-- left-side darkening so the copy always stays legible -->
+  <div class="hero__scrim"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <span class="script">Welcome to</span>
+      <h1>Forest House<br>Cafe</h1>
+      <p>A cozy escape surrounded by nature,<br>great food and good vibes.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#menu">Explore Menu</a>
+        <a class="btn btn--outline" href="#book">Book a Table</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="hero__arrow hero__arrow--prev" id="prev" aria-label="Previous slide">
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button class="hero__arrow hero__arrow--next" id="next" aria-label="Next slide">
+    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <div class="hero__dots" id="dots"></div>
+</section>
+
+<!-- ── About ───────────────────────────────────────────── -->
+<section class="about" id="about">
+  <div class="wrap about__grid">
+    <figure class="about__photo">
+      <img src="images/about.jpg" alt="Entrance of Forest House Cafe">
+    </figure>
+
+    <div class="about__copy">
+      <span class="eyebrow">About Us</span>
+      <h2>Where Nature Meets<br>Taste &amp; Togetherness</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+      <p>
+        At Forest House Cafe, we believe in wholesome food, warm hospitality and
+        creating a space where memories are made. Whether it's a coffee date, a
+        family lunch or a work session — we've got the perfect vibe for you.
+      </p>
+      <a class="btn btn--solid" href="#gallery">Know More</a>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <svg class="feature__ico" viewBox="0 0 48 48"><path d="M8 34h32M10 34a14 14 0 0 1 28 0M24 20v-4M24 14a2 2 0 1 1 0-.01M6 40h36"/></svg>
+        <h3>Delicious Food</h3>
+        <p>A wide range of cuisines made with love.</p>
+      </div>
+      <div class="feature">
+        <svg class="feature__ico" viewBox="0 0 48 48"><path d="M10 20v18M38 20v18M6 20h12M30 20h12M12 20a6 6 0 0 1 12 0M24 20a6 6 0 0 1 12 0M16 30h16"/></svg>
+        <h3>Cozy Ambience</h3>
+        <p>Forest-themed decor with indoor &amp; rooftop seating.</p>
+      </div>
+      <div class="feature">
+        <svg class="feature__ico" viewBox="0 0 48 48"><path d="M24 6a12 12 0 0 0-12 12c0 9 12 24 12 24s12-15 12-24A12 12 0 0 0 24 6Z"/><circle cx="24" cy="18" r="4.5"/></svg>
+        <h3>Great Location</h3>
+        <p>Located in the heart of Dwarka, easy to reach.</p>
+      </div>
+      <div class="feature">
+        <svg class="feature__ico" viewBox="0 0 48 48"><circle cx="24" cy="16" r="6"/><circle cx="11" cy="20" r="5"/><circle cx="37" cy="20" r="5"/><path d="M13 38a11 11 0 0 1 22 0M4 36a8 8 0 0 1 8-8M44 36a8 8 0 0 0-8-8"/></svg>
+        <h3>Friendly Service</h3>
+        <p>Warm, attentive staff always at your service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Info strip ──────────────────────────────────────── -->
+<section class="strip">
+  <div class="wrap strip__grid">
+    <div class="strip__item">
+      <span class="strip__ico">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l7 5"/></svg>
+      </span>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>12:00 PM – 10:45 PM<br>(Everyday)</p>
+      </div>
+    </div>
+    <div class="strip__item">
+      <span class="strip__ico">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M18 15h12M18 21h12M27 15c4 0 6 2 6 5s-2 5-6 5h-9l12 10"/></svg>
+      </span>
+      <div>
+        <h4>Average Cost</h4>
+        <p>₹500 for two people<br>(approx.)</p>
+      </div>
+    </div>
+    <div class="strip__item">
+      <span class="strip__ico">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 34c0-8 4-13 11-14-1 9-5 14-11 14Zm0 0c0-8-4-13-11-14 1 9 5 14 11 14Z"/></svg>
+      </span>
+      <div>
+        <h4>Cuisines</h4>
+        <p>North Indian, Chinese,<br>Continental, Fast Food &amp; Beverages</p>
+      </div>
+    </div>
+    <div class="strip__item">
+      <span class="strip__ico">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M13 27h22M15 27l3-7h12l3 7v5H15v-5Z"/><circle cx="18.5" cy="32" r="1.8"/><circle cx="29.5" cy="32" r="1.8"/></svg>
+      </span>
+      <div>
+        <h4>Facilities</h4>
+        <p>Free Parking, Wi-Fi, Delivery,<br>Takeaway &amp; more</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Menu ────────────────────────────────────────────── -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <header class="shead reveal">
+      <span class="eyebrow">Our Menu</span>
+      <h2>Signature Favourites</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+      <p class="shead__sub">Freshly prepared, generously served — a little something for every craving.</p>
+    </header>
+
+    <div class="menu__tabs reveal" id="menuTabs" role="tablist" aria-label="Menu categories">
+      <button class="tab is-active" role="tab" aria-selected="true"  data-cat="all">All</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="pizza">Pizza</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="pasta">Pasta</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="chinese">Chinese</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="north">North Indian</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="coffee">Coffee</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="mocktail">Mocktails</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="dessert">Desserts</button>
+    </div>
+
+    <div class="menu__grid" id="menuGrid">
+      <article class="dish reveal" data-cat="pizza">
+        <div class="dish__top"><h3>Forest Farmhouse Pizza</h3><span class="dish__price">₹329</span></div>
+        <p>Hand-tossed base, bell peppers, sweet corn, olives, mozzarella.</p>
+      </article>
+      <article class="dish reveal" data-cat="pizza">
+        <div class="dish__top"><h3>Peri Peri Paneer Pizza</h3><span class="dish__price">₹359</span></div>
+        <p>Smoky peri peri paneer, onion, jalapeño, extra cheese.</p>
+      </article>
+      <article class="dish reveal" data-cat="pasta">
+        <div class="dish__top"><h3>Alfredo White Sauce Pasta</h3><span class="dish__price">₹299</span></div>
+        <p>Creamy alfredo, herbs, parmesan, garden vegetables.</p>
+      </article>
+      <article class="dish reveal" data-cat="pasta">
+        <div class="dish__top"><h3>Arrabbiata Red Sauce Pasta</h3><span class="dish__price">₹279</span></div>
+        <p>Tangy tomato basil sauce with a gentle chilli kick.</p>
+      </article>
+      <article class="dish reveal" data-cat="chinese">
+        <div class="dish__top"><h3>Chilli Paneer Dry</h3><span class="dish__price">₹289</span></div>
+        <p>Wok-tossed paneer, capsicum, onion, house schezwan glaze.</p>
+      </article>
+      <article class="dish reveal" data-cat="chinese">
+        <div class="dish__top"><h3>Hakka Noodles</h3><span class="dish__price">₹239</span></div>
+        <p>Classic street-style noodles tossed with crisp vegetables.</p>
+      </article>
+      <article class="dish reveal" data-cat="north">
+        <div class="dish__top"><h3>Paneer Butter Masala</h3><span class="dish__price">₹319</span></div>
+        <p>Rich tomato-cashew gravy, soft paneer, butter finish.</p>
+      </article>
+      <article class="dish reveal" data-cat="north">
+        <div class="dish__top"><h3>Dal Makhani</h3><span class="dish__price">₹269</span></div>
+        <p>Slow-cooked black lentils, cream, a whisper of smoke.</p>
+      </article>
+      <article class="dish reveal" data-cat="coffee">
+        <div class="dish__top"><h3>Hazelnut Cappuccino</h3><span class="dish__price">₹179</span></div>
+        <p>Double shot espresso, steamed milk, roasted hazelnut.</p>
+      </article>
+      <article class="dish reveal" data-cat="coffee">
+        <div class="dish__top"><h3>Cold Coffee with Ice Cream</h3><span class="dish__price">₹199</span></div>
+        <p>Thick, frothy, topped with a scoop of vanilla.</p>
+      </article>
+      <article class="dish reveal" data-cat="mocktail">
+        <div class="dish__top"><h3>Virgin Mojito</h3><span class="dish__price">₹169</span></div>
+        <p>Fresh mint, lime, crushed ice, sparkling soda.</p>
+      </article>
+      <article class="dish reveal" data-cat="mocktail">
+        <div class="dish__top"><h3>Blue Lagoon</h3><span class="dish__price">₹179</span></div>
+        <p>Blue curaçao, lemon, soda — cool and citrus-bright.</p>
+      </article>
+      <article class="dish reveal" data-cat="dessert">
+        <div class="dish__top"><h3>Molten Chocolate Lava Cake</h3><span class="dish__price">₹189</span></div>
+        <p>Warm centre, served with vanilla ice cream.</p>
+      </article>
+      <article class="dish reveal" data-cat="dessert">
+        <div class="dish__top"><h3>Classic Blueberry Cheesecake</h3><span class="dish__price">₹209</span></div>
+        <p>Baked cheesecake, buttery crumb, blueberry compote.</p>
+      </article>
+    </div>
+
+    <p class="menu__note reveal">Prices are indicative and inclusive of taxes. Menu subject to seasonal change.</p>
+  </div>
+</section>
+
+<!-- ── Gallery ─────────────────────────────────────────── -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <header class="shead shead--light reveal">
+      <span class="eyebrow">Gallery</span>
+      <h2>A Look Inside</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+    </header>
+
+    <div class="gallery__grid reveal" id="galleryGrid">
+      <button class="shot shot--wide" data-src="images/hero-2.jpg">
+        <img src="images/hero-2.jpg" alt="Rooftop seating under string lights" loading="lazy">
+      </button>
+      <button class="shot" data-src="images/about.jpg">
+        <img src="images/about.jpg" alt="Entrance of Forest House Cafe" loading="lazy">
+      </button>
+      <button class="shot" data-src="images/hero-1.jpg">
+        <img src="images/hero-1.jpg" alt="Rooftop tables at sunset" loading="lazy">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close">
+    <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <img class="lightbox__img" id="lbImg" src="" alt="">
+</div>
+
+<!-- ── Events ──────────────────────────────────────────── -->
+<section class="events" id="events">
+  <div class="wrap">
+    <header class="shead reveal">
+      <span class="eyebrow">Events</span>
+      <h2>Celebrate With Us</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+      <p class="shead__sub">Birthdays, anniversaries, team dinners or an evening of live music — the rooftop is yours.</p>
+    </header>
+
+    <div class="events__grid">
+      <article class="ecard reveal">
+        <svg class="ecard__ico" viewBox="0 0 48 48"><path d="M12 22h24v18H12zM8 22h32M24 22V12M24 12a4 4 0 1 1 4-4c0 2-4 4-4 4Zm0 0a4 4 0 1 0-4-4c0 2 4 4 4 4Z"/></svg>
+        <h3>Birthday Parties</h3>
+        <p>Decor, cake setup and a table that fits the whole crew.</p>
+      </article>
+      <article class="ecard reveal">
+        <svg class="ecard__ico" viewBox="0 0 48 48"><path d="M24 40s-14-8-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10-14 18-14 18Z"/></svg>
+        <h3>Anniversaries</h3>
+        <p>Candlelit corners, quiet music and a view worth staying for.</p>
+      </article>
+      <article class="ecard reveal">
+        <svg class="ecard__ico" viewBox="0 0 48 48"><path d="M8 40V20l8-6 8 6v20M24 40V26l8-6 8 6v14M6 40h36M14 26h4M14 32h4M32 32h4"/></svg>
+        <h3>Corporate Events</h3>
+        <p>Wi-Fi, power points and space for offsites or team lunches.</p>
+      </article>
+      <article class="ecard reveal">
+        <svg class="ecard__ico" viewBox="0 0 48 48"><path d="M18 34a5 5 0 1 1-5-5 5 5 0 0 1 5 5Zm0 0V12l20-4v22M38 30a5 5 0 1 1-5-5 5 5 0 0 1 5 5ZM18 20l20-4"/></svg>
+        <h3>Live Music Nights</h3>
+        <p>Acoustic sets under the string lights, every weekend.</p>
+      </article>
+      <article class="ecard reveal">
+        <svg class="ecard__ico" viewBox="0 0 48 48"><path d="M10 38V16a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v22M10 38h28M16 38V26h16v12M20 18h8"/></svg>
+        <h3>Private Dining</h3>
+        <p>Book a section — or the whole rooftop — just for your people.</p>
+      </article>
+      <article class="ecard ecard--cta reveal">
+        <h3>Planning something?</h3>
+        <p>Tell us the date and headcount, we'll take it from there.</p>
+        <a class="btn btn--solid" href="#book">Book Your Event</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── Reservation ─────────────────────────────────────── -->
+<section class="book" id="book">
+  <div class="wrap book__grid">
+    <div class="book__copy reveal">
+      <span class="eyebrow">Reservation</span>
+      <h2>Reserve Your Table</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+      <p>
+        Fill in the details and we'll open WhatsApp with your request ready to send —
+        our team confirms within a few minutes during opening hours.
+      </p>
+      <ul class="book__list">
+        <li>Open every day, 12:00 PM – 10:45 PM</li>
+        <li>Indoor &amp; rooftop seating available</li>
+        <li>Large groups welcome — just tell us the headcount</li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="bookForm" novalidate>
+      <div class="field">
+        <label for="bName">Name</label>
+        <input id="bName" name="name" type="text" required placeholder="Your name">
+      </div>
+      <div class="field">
+        <label for="bPhone">Phone</label>
+        <input id="bPhone" name="phone" type="tel" required placeholder="10-digit mobile number"
+               inputmode="numeric" pattern="[0-9]{10}">
+      </div>
+      <div class="field">
+        <label for="bDate">Date</label>
+        <input id="bDate" name="date" type="date" required>
+      </div>
+      <div class="field">
+        <label for="bTime">Time</label>
+        <input id="bTime" name="time" type="time" required min="12:00" max="22:45" value="19:30">
+      </div>
+      <div class="field">
+        <label for="bGuests">Guests</label>
+        <select id="bGuests" name="guests" required>
+          <option value="2" selected>2 people</option>
+          <option value="3">3 people</option>
+          <option value="4">4 people</option>
+          <option value="6">5–6 people</option>
+          <option value="10">7–10 people</option>
+          <option value="10+">More than 10</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="bSeat">Seating</label>
+        <select id="bSeat" name="seating">
+          <option value="No preference" selected>No preference</option>
+          <option value="Rooftop">Rooftop</option>
+          <option value="Indoor">Indoor</option>
+        </select>
+      </div>
+      <div class="field field--full">
+        <label for="bNote">Special request <span class="opt">(optional)</span></label>
+        <textarea id="bNote" name="note" rows="3" placeholder="Birthday cake, high chair, quiet corner…"></textarea>
+      </div>
+
+      <p class="form__error" id="formError" role="alert" hidden></p>
+
+      <button class="btn btn--solid form__submit" type="submit">Reserve Your Table</button>
+      <p class="form__fine">Or simply call us at <a href="tel:+919999051009">+91 99990 51009</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ── FAQ ─────────────────────────────────────────────── -->
+<section class="faq">
+  <div class="wrap faq__inner">
+    <header class="shead reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Good To Know</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+    </header>
+
+    <div class="acc reveal" id="acc">
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">
+          Is parking available?
+          <svg class="acc__chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="acc__a"><p>Yes — free parking is available for guests right by the building.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">
+          Do you offer delivery and takeaway?
+          <svg class="acc__chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="acc__a"><p>Both. You can order takeaway at the counter or call us to arrange delivery.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">
+          Can I request rooftop seating?
+          <svg class="acc__chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="acc__a"><p>Absolutely — choose "Rooftop" while booking. It fills up fast on weekend evenings, so book early.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">
+          Do you host private events?
+          <svg class="acc__chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="acc__a"><p>Yes — birthdays, anniversaries, corporate dinners and full rooftop bookings. Send us the date and headcount and we'll plan it with you.</p></div>
+      </div>
+      <div class="acc__item">
+        <button class="acc__q" aria-expanded="false">
+          Are there vegetarian options?
+          <svg class="acc__chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="acc__a"><p>Plenty — a large part of our menu is vegetarian, and most dishes can be made to order.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ─────────────────────────────────────────── -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__copy reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Find Us in Dwarka</h2>
+      <span class="divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c0-5 3-8 8-9-1 6-4 9-8 9Zm0 0c0-5-3-8-8-9 1 6 4 9 8 9Z"/></svg>
+      </span>
+
+      <ul class="contact__list">
+        <li>
+          <svg class="ico ico--lg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div>
+            <h4>Address</h4>
+            <p>Plot No. 32, Pocket C-18, Sector 17,<br>Dwarka, New Delhi – 110078</p>
+          </div>
+        </li>
+        <li>
+          <svg class="ico ico--lg" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+          <div>
+            <h4>Phone &amp; WhatsApp</h4>
+            <p><a href="tel:+919999051009">+91 99990 51009</a></p>
+          </div>
+        </li>
+        <li>
+          <svg class="ico ico--lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:info@foresthousecafe.com">info@foresthousecafe.com</a></p>
+          </div>
+        </li>
+        <li>
+          <svg class="ico ico--lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>12:00 PM – 10:45 PM, every day</p>
+          </div>
+        </li>
+      </ul>
+
+      <a class="btn btn--solid" target="_blank" rel="noopener"
+         href="https://maps.google.com/?q=Plot+No+32+Pocket+C-18+Sector+17+Dwarka+New+Delhi">Get Directions</a>
+    </div>
+
+    <div class="contact__map reveal">
+      <iframe
+        title="Forest House Cafe location on Google Maps"
+        src="https://maps.google.com/maps?q=Plot%20No%2032%20Pocket%20C-18%20Sector%2017%20Dwarka%20New%20Delhi&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ──────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <a class="brand" href="#">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <path d="M24 6 8 20v20h32V20L24 6Z" class="house"/>
+            <path d="M24 6 8 20h32L24 6Z" class="roof"/>
+            <circle cx="13" cy="14" r="7" class="leaf"/><circle cx="35" cy="14" r="7" class="leaf"/>
+            <circle cx="24" cy="8"  r="7" class="leaf"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>FOREST HOUSE</strong>
+          <em>CAFE</em>
+        </span>
+      </a>
+      <p class="footer__blurb">
+        A cozy escape in the heart of Dwarka — good food, warm light
+        and a rooftop that feels a world away.
+      </p>
+    </div>
+
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer__links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#book">Book a Table</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Visit</h4>
+      <p class="footer__text">
+        Plot No. 32, Pocket C-18,<br>
+        Sector 17, Dwarka,<br>
+        New Delhi – 110078
+      </p>
+      <p class="footer__text">12:00 PM – 10:45 PM<br>(Everyday)</p>
+    </div>
+
+    <div>
+      <h4>Get in Touch</h4>
+      <p class="footer__text">
+        <a href="tel:+919999051009">+91 99990 51009</a><br>
+        <a href="mailto:info@foresthousecafe.com">info@foresthousecafe.com</a>
+      </p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V9a1 1 0 0 1 1-1Z"/></svg>
+        </a>
+        <a href="https://wa.me/919999051009" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1.1-3.9A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.4-.8-1 .8a4.6 4.6 0 0 1-2.1-2.1l.8-1L11 9.5c0-.5-.4-1-1-1s-1 .5-1 1Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap footer__bar">
+    <p>© <span id="year">2026</span> Forest House Cafe. All rights reserved.</p>
+    <p class="footer__legal">
+      <a href="#">Privacy Policy</a>
+      <span class="topbar__sep"></span>
+      <a href="#">Terms of Service</a>
+    </p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919999051009" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1.1-3.9A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5.6 0 1-.5 1-1l-1.4-.8-1 .8a4.6 4.6 0 0 1-2.1-2.1l.8-1L11 9.5c0-.5-.4-1-1-1s-1 .5-1 1Z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
